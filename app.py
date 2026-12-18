@@ -192,7 +192,6 @@ elif page=='Data explorer':
             raw=pd.read_csv(ROOT/'data/crime_incidents.csv')
             raw=raw[raw.area_code.isin(areas)&raw.incident_month.str[:4].isin(years)]
             st.dataframe(raw,width='stretch')
-    st.caption('Uploaded data must be synthetic and aggregate-only. Do not substitute identifiable real records into this public prototype.')
 else:
     st.subheader('Research information')
     st.markdown('**SafeCommunity: Community Crime Incident Pattern Analysis and Interactive Decision Support Dashboard for Crime Prevention Using K-Means Clustering in Rosario, Agusan del Sur**')
@@ -201,4 +200,3 @@ else:
     st.write('Institution: Agusan del Sur State University')
     st.write('Technique: K-Means Clustering of area-month incident counts.')
     st.write('Purpose: Support aggregated community safety planning and crime prevention research.')
-    st.info('The fictional dataset is designed for Capstone 1 software demonstration. Actual data access, stakeholder approval and real-world validation remain proposed.')
