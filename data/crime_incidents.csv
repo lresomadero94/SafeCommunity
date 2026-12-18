@@ -1,0 +1,1501 @@
+incident_id,area_code,incident_month,crime_type,crime_category,case_status,reporting_source,data_status
+SC-00001,AREA-01,2023-01,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00002,AREA-01,2023-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00003,AREA-01,2023-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00004,AREA-01,2023-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00005,AREA-01,2023-01,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00006,AREA-01,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00007,AREA-02,2023-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00008,AREA-02,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00009,AREA-02,2023-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00010,AREA-02,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00011,AREA-02,2023-01,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00012,AREA-03,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00013,AREA-03,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00014,AREA-03,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00015,AREA-03,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00016,AREA-03,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00017,AREA-03,2023-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00018,AREA-04,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00019,AREA-04,2023-01,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00020,AREA-04,2023-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00021,AREA-04,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00022,AREA-04,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00023,AREA-04,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00024,AREA-05,2023-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00025,AREA-05,2023-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00026,AREA-05,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00027,AREA-05,2023-01,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00028,AREA-05,2023-01,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00029,AREA-06,2023-01,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00030,AREA-06,2023-01,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00031,AREA-06,2023-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00032,AREA-06,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00033,AREA-07,2023-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00034,AREA-07,2023-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00035,AREA-08,2023-01,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00036,AREA-09,2023-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00037,AREA-09,2023-01,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00038,AREA-09,2023-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00039,AREA-09,2023-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00040,AREA-10,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00041,AREA-11,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00042,AREA-11,2023-01,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00043,AREA-11,2023-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00044,AREA-11,2023-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00045,AREA-11,2023-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00046,AREA-11,2023-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00047,AREA-11,2023-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00048,AREA-12,2023-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00049,AREA-12,2023-01,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00050,AREA-12,2023-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00051,AREA-01,2023-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00052,AREA-01,2023-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00053,AREA-01,2023-02,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00054,AREA-01,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00055,AREA-02,2023-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00056,AREA-02,2023-02,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00057,AREA-02,2023-02,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00058,AREA-03,2023-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00059,AREA-03,2023-02,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00060,AREA-03,2023-02,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00061,AREA-03,2023-02,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00062,AREA-03,2023-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00063,AREA-03,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00064,AREA-04,2023-02,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00065,AREA-04,2023-02,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00066,AREA-04,2023-02,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00067,AREA-04,2023-02,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00068,AREA-04,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00069,AREA-05,2023-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00070,AREA-05,2023-02,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00071,AREA-05,2023-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00072,AREA-05,2023-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00073,AREA-05,2023-02,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00074,AREA-05,2023-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00075,AREA-05,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00076,AREA-06,2023-02,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00077,AREA-06,2023-02,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00078,AREA-06,2023-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00079,AREA-06,2023-02,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00080,AREA-06,2023-02,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00081,AREA-07,2023-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00082,AREA-07,2023-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00083,AREA-07,2023-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00084,AREA-07,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00085,AREA-08,2023-02,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00086,AREA-08,2023-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00087,AREA-08,2023-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00088,AREA-08,2023-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00089,AREA-09,2023-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00090,AREA-09,2023-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00091,AREA-09,2023-02,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00092,AREA-10,2023-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00093,AREA-10,2023-02,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00094,AREA-10,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00095,AREA-10,2023-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00096,AREA-11,2023-02,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00097,AREA-11,2023-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00098,AREA-11,2023-02,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00099,AREA-11,2023-02,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00100,AREA-12,2023-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00101,AREA-12,2023-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00102,AREA-01,2023-03,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00103,AREA-02,2023-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00104,AREA-02,2023-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00105,AREA-02,2023-03,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00106,AREA-02,2023-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00107,AREA-03,2023-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00108,AREA-03,2023-03,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00109,AREA-03,2023-03,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00110,AREA-03,2023-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00111,AREA-04,2023-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00112,AREA-04,2023-03,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00113,AREA-04,2023-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00114,AREA-04,2023-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00115,AREA-04,2023-03,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00116,AREA-04,2023-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00117,AREA-05,2023-03,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00118,AREA-05,2023-03,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00119,AREA-05,2023-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00120,AREA-05,2023-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00121,AREA-05,2023-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00122,AREA-05,2023-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00123,AREA-06,2023-03,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00124,AREA-07,2023-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00125,AREA-07,2023-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00126,AREA-07,2023-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00127,AREA-09,2023-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00128,AREA-10,2023-03,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00129,AREA-10,2023-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00130,AREA-10,2023-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00131,AREA-10,2023-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00132,AREA-11,2023-03,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00133,AREA-11,2023-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00134,AREA-11,2023-03,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00135,AREA-11,2023-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00136,AREA-12,2023-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00137,AREA-12,2023-03,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00138,AREA-12,2023-03,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00139,AREA-12,2023-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00140,AREA-01,2023-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00141,AREA-01,2023-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00142,AREA-02,2023-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00143,AREA-02,2023-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00144,AREA-02,2023-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00145,AREA-03,2023-04,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00146,AREA-03,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00147,AREA-03,2023-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00148,AREA-03,2023-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00149,AREA-03,2023-04,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00150,AREA-04,2023-04,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00151,AREA-04,2023-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00152,AREA-04,2023-04,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00153,AREA-04,2023-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00154,AREA-04,2023-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00155,AREA-05,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00156,AREA-05,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00157,AREA-05,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00158,AREA-05,2023-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00159,AREA-05,2023-04,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00160,AREA-06,2023-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00161,AREA-06,2023-04,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00162,AREA-07,2023-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00163,AREA-07,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00164,AREA-07,2023-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00165,AREA-08,2023-04,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00166,AREA-08,2023-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00167,AREA-08,2023-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00168,AREA-09,2023-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00169,AREA-09,2023-04,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00170,AREA-09,2023-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00171,AREA-10,2023-04,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00172,AREA-10,2023-04,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00173,AREA-10,2023-04,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00174,AREA-10,2023-04,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00175,AREA-10,2023-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00176,AREA-10,2023-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00177,AREA-10,2023-04,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00178,AREA-11,2023-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00179,AREA-11,2023-04,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00180,AREA-11,2023-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00181,AREA-12,2023-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00182,AREA-12,2023-04,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00183,AREA-12,2023-04,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00184,AREA-12,2023-04,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00185,AREA-01,2023-05,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00186,AREA-01,2023-05,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00187,AREA-01,2023-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00188,AREA-02,2023-05,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00189,AREA-02,2023-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00190,AREA-02,2023-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00191,AREA-02,2023-05,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00192,AREA-02,2023-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00193,AREA-02,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00194,AREA-02,2023-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00195,AREA-02,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00196,AREA-02,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00197,AREA-02,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00198,AREA-02,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00199,AREA-02,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00200,AREA-02,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00201,AREA-02,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00202,AREA-03,2023-05,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00203,AREA-03,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00204,AREA-03,2023-05,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00205,AREA-04,2023-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00206,AREA-04,2023-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00207,AREA-04,2023-05,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00208,AREA-05,2023-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00209,AREA-05,2023-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00210,AREA-05,2023-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00211,AREA-05,2023-05,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00212,AREA-05,2023-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00213,AREA-06,2023-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00214,AREA-06,2023-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00215,AREA-07,2023-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00216,AREA-07,2023-05,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00217,AREA-07,2023-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00218,AREA-07,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00219,AREA-09,2023-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00220,AREA-09,2023-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00221,AREA-09,2023-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00222,AREA-10,2023-05,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00223,AREA-10,2023-05,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00224,AREA-10,2023-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00225,AREA-11,2023-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00226,AREA-11,2023-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00227,AREA-11,2023-05,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00228,AREA-11,2023-05,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00229,AREA-11,2023-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00230,AREA-11,2023-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00231,AREA-11,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00232,AREA-12,2023-05,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00233,AREA-12,2023-05,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00234,AREA-12,2023-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00235,AREA-12,2023-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00236,AREA-12,2023-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00237,AREA-01,2023-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00238,AREA-01,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00239,AREA-01,2023-06,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00240,AREA-01,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00241,AREA-02,2023-06,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00242,AREA-02,2023-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00243,AREA-02,2023-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00244,AREA-02,2023-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00245,AREA-02,2023-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00246,AREA-02,2023-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00247,AREA-02,2023-06,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00248,AREA-02,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00249,AREA-02,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00250,AREA-03,2023-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00251,AREA-03,2023-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00252,AREA-03,2023-06,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00253,AREA-03,2023-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00254,AREA-03,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00255,AREA-03,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00256,AREA-03,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00257,AREA-04,2023-06,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00258,AREA-05,2023-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00259,AREA-06,2023-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00260,AREA-06,2023-06,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00261,AREA-06,2023-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00262,AREA-06,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00263,AREA-07,2023-06,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00264,AREA-07,2023-06,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00265,AREA-07,2023-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00266,AREA-07,2023-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00267,AREA-07,2023-06,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00268,AREA-08,2023-06,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00269,AREA-09,2023-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00270,AREA-09,2023-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00271,AREA-09,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00272,AREA-09,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00273,AREA-09,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00274,AREA-10,2023-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00275,AREA-11,2023-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00276,AREA-11,2023-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00277,AREA-11,2023-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00278,AREA-11,2023-06,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00279,AREA-11,2023-06,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00280,AREA-11,2023-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00281,AREA-11,2023-06,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00282,AREA-11,2023-06,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00283,AREA-11,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00284,AREA-11,2023-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00285,AREA-12,2023-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00286,AREA-12,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00287,AREA-12,2023-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00288,AREA-01,2023-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00289,AREA-02,2023-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00290,AREA-02,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00291,AREA-02,2023-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00292,AREA-02,2023-07,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00293,AREA-02,2023-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00294,AREA-02,2023-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00295,AREA-02,2023-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00296,AREA-02,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00297,AREA-03,2023-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00298,AREA-03,2023-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00299,AREA-03,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00300,AREA-03,2023-07,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00301,AREA-04,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00302,AREA-04,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00303,AREA-04,2023-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00304,AREA-04,2023-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00305,AREA-05,2023-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00306,AREA-05,2023-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00307,AREA-06,2023-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00308,AREA-06,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00309,AREA-06,2023-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00310,AREA-06,2023-07,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00311,AREA-06,2023-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00312,AREA-07,2023-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00313,AREA-08,2023-07,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00314,AREA-08,2023-07,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00315,AREA-08,2023-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00316,AREA-08,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00317,AREA-08,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00318,AREA-09,2023-07,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00319,AREA-09,2023-07,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00320,AREA-09,2023-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00321,AREA-09,2023-07,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00322,AREA-09,2023-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00323,AREA-10,2023-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00324,AREA-10,2023-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00325,AREA-11,2023-07,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00326,AREA-11,2023-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00327,AREA-11,2023-07,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00328,AREA-11,2023-07,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00329,AREA-11,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00330,AREA-12,2023-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00331,AREA-12,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00332,AREA-12,2023-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00333,AREA-01,2023-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00334,AREA-01,2023-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00335,AREA-01,2023-08,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00336,AREA-01,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00337,AREA-02,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00338,AREA-02,2023-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00339,AREA-02,2023-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00340,AREA-02,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00341,AREA-03,2023-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00342,AREA-03,2023-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00343,AREA-03,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00344,AREA-04,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00345,AREA-04,2023-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00346,AREA-04,2023-08,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00347,AREA-05,2023-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00348,AREA-06,2023-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00349,AREA-06,2023-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00350,AREA-06,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00351,AREA-06,2023-08,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00352,AREA-07,2023-08,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00353,AREA-07,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00354,AREA-07,2023-08,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00355,AREA-07,2023-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00356,AREA-07,2023-08,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00357,AREA-07,2023-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00358,AREA-07,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00359,AREA-08,2023-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00360,AREA-08,2023-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00361,AREA-08,2023-08,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00362,AREA-09,2023-08,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00363,AREA-09,2023-08,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00364,AREA-09,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00365,AREA-09,2023-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00366,AREA-10,2023-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00367,AREA-10,2023-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00368,AREA-10,2023-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00369,AREA-11,2023-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00370,AREA-11,2023-08,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00371,AREA-11,2023-08,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00372,AREA-12,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00373,AREA-12,2023-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00374,AREA-12,2023-08,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00375,AREA-12,2023-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00376,AREA-01,2023-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00377,AREA-01,2023-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00378,AREA-02,2023-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00379,AREA-02,2023-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00380,AREA-02,2023-09,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00381,AREA-02,2023-09,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00382,AREA-03,2023-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00383,AREA-03,2023-09,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00384,AREA-03,2023-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00385,AREA-03,2023-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00386,AREA-03,2023-09,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00387,AREA-04,2023-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00388,AREA-04,2023-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00389,AREA-04,2023-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00390,AREA-05,2023-09,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00391,AREA-06,2023-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00392,AREA-06,2023-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00393,AREA-06,2023-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00394,AREA-07,2023-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00395,AREA-07,2023-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00396,AREA-07,2023-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00397,AREA-08,2023-09,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00398,AREA-08,2023-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00399,AREA-09,2023-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00400,AREA-09,2023-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00401,AREA-09,2023-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00402,AREA-09,2023-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00403,AREA-10,2023-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00404,AREA-10,2023-09,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00405,AREA-10,2023-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00406,AREA-11,2023-09,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00407,AREA-11,2023-09,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00408,AREA-11,2023-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00409,AREA-11,2023-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00410,AREA-12,2023-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00411,AREA-12,2023-09,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00412,AREA-01,2023-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00413,AREA-01,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00414,AREA-01,2023-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00415,AREA-01,2023-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00416,AREA-01,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00417,AREA-01,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00418,AREA-02,2023-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00419,AREA-02,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00420,AREA-02,2023-10,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00421,AREA-02,2023-10,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00422,AREA-03,2023-10,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00423,AREA-03,2023-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00424,AREA-04,2023-10,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00425,AREA-04,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00426,AREA-04,2023-10,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00427,AREA-04,2023-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00428,AREA-04,2023-10,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00429,AREA-05,2023-10,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00430,AREA-05,2023-10,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00431,AREA-05,2023-10,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00432,AREA-06,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00433,AREA-06,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00434,AREA-06,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00435,AREA-06,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00436,AREA-07,2023-10,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00437,AREA-07,2023-10,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00438,AREA-07,2023-10,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00439,AREA-07,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00440,AREA-08,2023-10,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00441,AREA-08,2023-10,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00442,AREA-08,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00443,AREA-09,2023-10,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00444,AREA-09,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00445,AREA-10,2023-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00446,AREA-11,2023-10,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00447,AREA-11,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00448,AREA-12,2023-10,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00449,AREA-12,2023-10,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00450,AREA-12,2023-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00451,AREA-12,2023-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00452,AREA-01,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00453,AREA-01,2023-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00454,AREA-01,2023-11,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00455,AREA-02,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00456,AREA-02,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00457,AREA-02,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00458,AREA-02,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00459,AREA-02,2023-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00460,AREA-02,2023-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00461,AREA-03,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00462,AREA-03,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00463,AREA-03,2023-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00464,AREA-03,2023-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00465,AREA-04,2023-11,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00466,AREA-05,2023-11,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00467,AREA-06,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00468,AREA-06,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00469,AREA-06,2023-11,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00470,AREA-07,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00471,AREA-07,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00472,AREA-07,2023-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00473,AREA-08,2023-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00474,AREA-08,2023-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00475,AREA-09,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00476,AREA-09,2023-11,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00477,AREA-09,2023-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00478,AREA-10,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00479,AREA-10,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00480,AREA-10,2023-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00481,AREA-11,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00482,AREA-11,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00483,AREA-11,2023-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00484,AREA-11,2023-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00485,AREA-11,2023-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00486,AREA-11,2023-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00487,AREA-11,2023-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00488,AREA-12,2023-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00489,AREA-12,2023-11,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00490,AREA-12,2023-11,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00491,AREA-12,2023-11,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00492,AREA-12,2023-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00493,AREA-01,2023-12,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00494,AREA-01,2023-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00495,AREA-01,2023-12,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00496,AREA-01,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00497,AREA-02,2023-12,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00498,AREA-02,2023-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00499,AREA-02,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00500,AREA-02,2023-12,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00501,AREA-02,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00502,AREA-02,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00503,AREA-02,2023-12,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00504,AREA-02,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00505,AREA-02,2023-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00506,AREA-02,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00507,AREA-03,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00508,AREA-03,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00509,AREA-03,2023-12,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00510,AREA-03,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00511,AREA-03,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00512,AREA-04,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00513,AREA-04,2023-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00514,AREA-04,2023-12,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00515,AREA-04,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00516,AREA-04,2023-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00517,AREA-04,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00518,AREA-05,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00519,AREA-05,2023-12,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00520,AREA-05,2023-12,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00521,AREA-06,2023-12,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00522,AREA-06,2023-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00523,AREA-07,2023-12,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00524,AREA-07,2023-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00525,AREA-07,2023-12,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00526,AREA-08,2023-12,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00527,AREA-08,2023-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00528,AREA-08,2023-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00529,AREA-09,2023-12,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00530,AREA-09,2023-12,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00531,AREA-10,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00532,AREA-10,2023-12,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00533,AREA-10,2023-12,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00534,AREA-10,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00535,AREA-10,2023-12,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00536,AREA-11,2023-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00537,AREA-11,2023-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00538,AREA-11,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00539,AREA-11,2023-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00540,AREA-12,2023-12,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00541,AREA-12,2023-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00542,AREA-01,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00543,AREA-01,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00544,AREA-01,2024-01,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00545,AREA-02,2024-01,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00546,AREA-02,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00547,AREA-02,2024-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00548,AREA-02,2024-01,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00549,AREA-02,2024-01,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00550,AREA-02,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00551,AREA-02,2024-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00552,AREA-03,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00553,AREA-03,2024-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00554,AREA-03,2024-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00555,AREA-03,2024-01,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00556,AREA-03,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00557,AREA-04,2024-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00558,AREA-04,2024-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00559,AREA-04,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00560,AREA-05,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00561,AREA-05,2024-01,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00562,AREA-05,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00563,AREA-05,2024-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00564,AREA-05,2024-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00565,AREA-06,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00566,AREA-06,2024-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00567,AREA-06,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00568,AREA-06,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00569,AREA-07,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00570,AREA-07,2024-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00571,AREA-07,2024-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00572,AREA-07,2024-01,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00573,AREA-07,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00574,AREA-07,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00575,AREA-08,2024-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00576,AREA-08,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00577,AREA-08,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00578,AREA-09,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00579,AREA-09,2024-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00580,AREA-09,2024-01,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00581,AREA-10,2024-01,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00582,AREA-10,2024-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00583,AREA-11,2024-01,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00584,AREA-11,2024-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00585,AREA-11,2024-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00586,AREA-11,2024-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00587,AREA-11,2024-01,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00588,AREA-11,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00589,AREA-11,2024-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00590,AREA-12,2024-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00591,AREA-01,2024-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00592,AREA-01,2024-02,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00593,AREA-02,2024-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00594,AREA-02,2024-02,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00595,AREA-02,2024-02,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00596,AREA-02,2024-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00597,AREA-03,2024-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00598,AREA-03,2024-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00599,AREA-03,2024-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00600,AREA-03,2024-02,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00601,AREA-03,2024-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00602,AREA-03,2024-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00603,AREA-03,2024-02,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00604,AREA-04,2024-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00605,AREA-05,2024-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00606,AREA-05,2024-02,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00607,AREA-05,2024-02,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00608,AREA-06,2024-02,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00609,AREA-06,2024-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00610,AREA-06,2024-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00611,AREA-06,2024-02,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00612,AREA-07,2024-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00613,AREA-07,2024-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00614,AREA-07,2024-02,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00615,AREA-07,2024-02,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00616,AREA-08,2024-02,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00617,AREA-09,2024-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00618,AREA-09,2024-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00619,AREA-09,2024-02,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00620,AREA-10,2024-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00621,AREA-11,2024-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00622,AREA-11,2024-02,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00623,AREA-11,2024-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00624,AREA-11,2024-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00625,AREA-11,2024-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00626,AREA-12,2024-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00627,AREA-12,2024-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00628,AREA-12,2024-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00629,AREA-12,2024-02,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00630,AREA-01,2024-03,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00631,AREA-01,2024-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00632,AREA-02,2024-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00633,AREA-02,2024-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00634,AREA-03,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00635,AREA-03,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00636,AREA-03,2024-03,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00637,AREA-04,2024-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00638,AREA-05,2024-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00639,AREA-05,2024-03,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00640,AREA-05,2024-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00641,AREA-05,2024-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00642,AREA-06,2024-03,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00643,AREA-06,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00644,AREA-06,2024-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00645,AREA-07,2024-03,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00646,AREA-07,2024-03,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00647,AREA-07,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00648,AREA-07,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00649,AREA-07,2024-03,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00650,AREA-07,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00651,AREA-07,2024-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00652,AREA-07,2024-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00653,AREA-07,2024-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00654,AREA-07,2024-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00655,AREA-08,2024-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00656,AREA-08,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00657,AREA-08,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00658,AREA-08,2024-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00659,AREA-08,2024-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00660,AREA-09,2024-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00661,AREA-09,2024-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00662,AREA-09,2024-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00663,AREA-10,2024-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00664,AREA-10,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00665,AREA-11,2024-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00666,AREA-11,2024-03,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00667,AREA-11,2024-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00668,AREA-12,2024-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00669,AREA-12,2024-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00670,AREA-12,2024-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00671,AREA-01,2024-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00672,AREA-01,2024-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00673,AREA-01,2024-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00674,AREA-01,2024-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00675,AREA-01,2024-04,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00676,AREA-02,2024-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00677,AREA-02,2024-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00678,AREA-02,2024-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00679,AREA-03,2024-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00680,AREA-04,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00681,AREA-04,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00682,AREA-04,2024-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00683,AREA-05,2024-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00684,AREA-05,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00685,AREA-05,2024-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00686,AREA-06,2024-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00687,AREA-06,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00688,AREA-07,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00689,AREA-07,2024-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00690,AREA-07,2024-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00691,AREA-08,2024-04,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00692,AREA-08,2024-04,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00693,AREA-09,2024-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00694,AREA-09,2024-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00695,AREA-10,2024-04,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00696,AREA-11,2024-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00697,AREA-12,2024-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00698,AREA-12,2024-04,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00699,AREA-12,2024-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00700,AREA-12,2024-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00701,AREA-12,2024-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00702,AREA-01,2024-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00703,AREA-01,2024-05,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00704,AREA-02,2024-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00705,AREA-02,2024-05,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00706,AREA-02,2024-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00707,AREA-02,2024-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00708,AREA-02,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00709,AREA-03,2024-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00710,AREA-03,2024-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00711,AREA-03,2024-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00712,AREA-03,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00713,AREA-04,2024-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00714,AREA-04,2024-05,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00715,AREA-04,2024-05,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00716,AREA-04,2024-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00717,AREA-05,2024-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00718,AREA-05,2024-05,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00719,AREA-05,2024-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00720,AREA-05,2024-05,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00721,AREA-05,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00722,AREA-06,2024-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00723,AREA-07,2024-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00724,AREA-07,2024-05,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00725,AREA-07,2024-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00726,AREA-07,2024-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00727,AREA-07,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00728,AREA-08,2024-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00729,AREA-08,2024-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00730,AREA-08,2024-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00731,AREA-08,2024-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00732,AREA-08,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00733,AREA-09,2024-05,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00734,AREA-09,2024-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00735,AREA-09,2024-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00736,AREA-09,2024-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00737,AREA-10,2024-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00738,AREA-10,2024-05,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00739,AREA-10,2024-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00740,AREA-10,2024-05,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00741,AREA-11,2024-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00742,AREA-12,2024-05,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00743,AREA-01,2024-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00744,AREA-01,2024-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00745,AREA-01,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00746,AREA-01,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00747,AREA-02,2024-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00748,AREA-02,2024-06,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00749,AREA-02,2024-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00750,AREA-02,2024-06,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00751,AREA-02,2024-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00752,AREA-03,2024-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00753,AREA-03,2024-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00754,AREA-03,2024-06,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00755,AREA-03,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00756,AREA-03,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00757,AREA-04,2024-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00758,AREA-04,2024-06,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00759,AREA-04,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00760,AREA-04,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00761,AREA-05,2024-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00762,AREA-05,2024-06,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00763,AREA-06,2024-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00764,AREA-06,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00765,AREA-06,2024-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00766,AREA-07,2024-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00767,AREA-07,2024-06,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00768,AREA-07,2024-06,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00769,AREA-08,2024-06,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00770,AREA-08,2024-06,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00771,AREA-08,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00772,AREA-09,2024-06,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00773,AREA-09,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00774,AREA-09,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00775,AREA-11,2024-06,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00776,AREA-11,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00777,AREA-11,2024-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00778,AREA-12,2024-06,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00779,AREA-12,2024-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00780,AREA-01,2024-07,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00781,AREA-01,2024-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00782,AREA-01,2024-07,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00783,AREA-01,2024-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00784,AREA-01,2024-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00785,AREA-01,2024-07,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00786,AREA-01,2024-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00787,AREA-01,2024-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00788,AREA-01,2024-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00789,AREA-01,2024-07,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00790,AREA-02,2024-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00791,AREA-02,2024-07,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00792,AREA-02,2024-07,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00793,AREA-02,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00794,AREA-02,2024-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00795,AREA-03,2024-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00796,AREA-03,2024-07,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00797,AREA-03,2024-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00798,AREA-04,2024-07,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00799,AREA-04,2024-07,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00800,AREA-04,2024-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00801,AREA-04,2024-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00802,AREA-05,2024-07,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00803,AREA-05,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00804,AREA-05,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00805,AREA-05,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00806,AREA-05,2024-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00807,AREA-05,2024-07,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00808,AREA-05,2024-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00809,AREA-06,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00810,AREA-06,2024-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00811,AREA-07,2024-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00812,AREA-08,2024-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00813,AREA-08,2024-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00814,AREA-08,2024-07,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00815,AREA-09,2024-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00816,AREA-10,2024-07,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00817,AREA-10,2024-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00818,AREA-10,2024-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00819,AREA-10,2024-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00820,AREA-11,2024-07,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00821,AREA-11,2024-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00822,AREA-12,2024-07,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00823,AREA-12,2024-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00824,AREA-01,2024-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00825,AREA-01,2024-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00826,AREA-01,2024-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00827,AREA-02,2024-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00828,AREA-02,2024-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00829,AREA-02,2024-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00830,AREA-02,2024-08,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00831,AREA-02,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00832,AREA-02,2024-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00833,AREA-02,2024-08,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00834,AREA-03,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00835,AREA-03,2024-08,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00836,AREA-05,2024-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00837,AREA-05,2024-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00838,AREA-05,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00839,AREA-06,2024-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00840,AREA-06,2024-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00841,AREA-06,2024-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00842,AREA-07,2024-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00843,AREA-07,2024-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00844,AREA-07,2024-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00845,AREA-08,2024-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00846,AREA-09,2024-08,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00847,AREA-10,2024-08,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00848,AREA-10,2024-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00849,AREA-10,2024-08,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00850,AREA-10,2024-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00851,AREA-11,2024-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00852,AREA-11,2024-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00853,AREA-11,2024-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00854,AREA-11,2024-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00855,AREA-11,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00856,AREA-12,2024-08,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00857,AREA-12,2024-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00858,AREA-12,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00859,AREA-12,2024-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00860,AREA-12,2024-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00861,AREA-12,2024-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00862,AREA-01,2024-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00863,AREA-01,2024-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00864,AREA-01,2024-09,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00865,AREA-02,2024-09,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00866,AREA-02,2024-09,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00867,AREA-02,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00868,AREA-02,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00869,AREA-03,2024-09,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00870,AREA-03,2024-09,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00871,AREA-03,2024-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00872,AREA-03,2024-09,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00873,AREA-03,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00874,AREA-04,2024-09,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00875,AREA-04,2024-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00876,AREA-04,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00877,AREA-05,2024-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00878,AREA-06,2024-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00879,AREA-06,2024-09,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00880,AREA-06,2024-09,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00881,AREA-06,2024-09,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00882,AREA-06,2024-09,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00883,AREA-07,2024-09,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00884,AREA-07,2024-09,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00885,AREA-07,2024-09,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00886,AREA-08,2024-09,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00887,AREA-08,2024-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00888,AREA-08,2024-09,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00889,AREA-08,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00890,AREA-09,2024-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00891,AREA-09,2024-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00892,AREA-09,2024-09,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00893,AREA-10,2024-09,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00894,AREA-10,2024-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00895,AREA-10,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00896,AREA-11,2024-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00897,AREA-11,2024-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00898,AREA-11,2024-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00899,AREA-11,2024-09,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00900,AREA-11,2024-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00901,AREA-12,2024-09,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00902,AREA-12,2024-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00903,AREA-12,2024-09,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00904,AREA-12,2024-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00905,AREA-12,2024-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00906,AREA-01,2024-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00907,AREA-01,2024-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00908,AREA-01,2024-10,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00909,AREA-02,2024-10,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00910,AREA-02,2024-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00911,AREA-02,2024-10,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00912,AREA-02,2024-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00913,AREA-02,2024-10,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00914,AREA-02,2024-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00915,AREA-02,2024-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00916,AREA-03,2024-10,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00917,AREA-03,2024-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00918,AREA-03,2024-10,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00919,AREA-04,2024-10,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00920,AREA-04,2024-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00921,AREA-04,2024-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00922,AREA-05,2024-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00923,AREA-05,2024-10,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-00924,AREA-05,2024-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00925,AREA-05,2024-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00926,AREA-05,2024-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00927,AREA-05,2024-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00928,AREA-05,2024-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00929,AREA-06,2024-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00930,AREA-06,2024-10,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00931,AREA-06,2024-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00932,AREA-06,2024-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00933,AREA-07,2024-10,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00934,AREA-07,2024-10,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00935,AREA-07,2024-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00936,AREA-07,2024-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00937,AREA-08,2024-10,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00938,AREA-08,2024-10,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00939,AREA-10,2024-10,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00940,AREA-10,2024-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00941,AREA-11,2024-10,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-00942,AREA-11,2024-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00943,AREA-11,2024-10,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00944,AREA-11,2024-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00945,AREA-12,2024-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00946,AREA-12,2024-10,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-00947,AREA-12,2024-10,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00948,AREA-12,2024-10,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00949,AREA-01,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00950,AREA-01,2024-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00951,AREA-02,2024-11,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00952,AREA-02,2024-11,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-00953,AREA-02,2024-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00954,AREA-02,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00955,AREA-03,2024-11,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00956,AREA-03,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00957,AREA-03,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00958,AREA-03,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00959,AREA-03,2024-11,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00960,AREA-03,2024-11,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00961,AREA-03,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00962,AREA-04,2024-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00963,AREA-04,2024-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00964,AREA-04,2024-11,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00965,AREA-04,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00966,AREA-04,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00967,AREA-05,2024-11,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00968,AREA-05,2024-11,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-00969,AREA-05,2024-11,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00970,AREA-06,2024-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00971,AREA-06,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00972,AREA-06,2024-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00973,AREA-07,2024-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00974,AREA-07,2024-11,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-00975,AREA-07,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00976,AREA-07,2024-11,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00977,AREA-07,2024-11,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00978,AREA-08,2024-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00979,AREA-08,2024-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-00980,AREA-08,2024-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00981,AREA-09,2024-11,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-00982,AREA-09,2024-11,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-00983,AREA-09,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00984,AREA-10,2024-11,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00985,AREA-10,2024-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00986,AREA-11,2024-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00987,AREA-11,2024-11,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-00988,AREA-12,2024-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-00989,AREA-12,2024-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-00990,AREA-12,2024-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00991,AREA-01,2024-12,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00992,AREA-01,2024-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00993,AREA-01,2024-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00994,AREA-02,2024-12,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-00995,AREA-02,2024-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00996,AREA-02,2024-12,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-00997,AREA-02,2024-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-00998,AREA-03,2024-12,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-00999,AREA-03,2024-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01000,AREA-03,2024-12,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01001,AREA-04,2024-12,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01002,AREA-04,2024-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01003,AREA-04,2024-12,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01004,AREA-04,2024-12,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01005,AREA-05,2024-12,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01006,AREA-05,2024-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01007,AREA-05,2024-12,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01008,AREA-06,2024-12,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01009,AREA-06,2024-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01010,AREA-07,2024-12,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01011,AREA-07,2024-12,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01012,AREA-07,2024-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01013,AREA-07,2024-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01014,AREA-08,2024-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01015,AREA-09,2024-12,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01016,AREA-09,2024-12,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01017,AREA-09,2024-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01018,AREA-09,2024-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01019,AREA-09,2024-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01020,AREA-10,2024-12,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01021,AREA-10,2024-12,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01022,AREA-11,2024-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01023,AREA-11,2024-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01024,AREA-11,2024-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01025,AREA-12,2024-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01026,AREA-01,2025-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01027,AREA-01,2025-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01028,AREA-01,2025-01,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01029,AREA-01,2025-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01030,AREA-01,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01031,AREA-01,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01032,AREA-01,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01033,AREA-01,2025-01,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01034,AREA-01,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01035,AREA-02,2025-01,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01036,AREA-02,2025-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01037,AREA-02,2025-01,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01038,AREA-02,2025-01,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01039,AREA-02,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01040,AREA-02,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01041,AREA-03,2025-01,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01042,AREA-03,2025-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01043,AREA-03,2025-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01044,AREA-03,2025-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01045,AREA-03,2025-01,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01046,AREA-03,2025-01,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01047,AREA-04,2025-01,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01048,AREA-04,2025-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01049,AREA-04,2025-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01050,AREA-04,2025-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01051,AREA-04,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01052,AREA-05,2025-01,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01053,AREA-05,2025-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01054,AREA-05,2025-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01055,AREA-05,2025-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01056,AREA-05,2025-01,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01057,AREA-06,2025-01,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01058,AREA-06,2025-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01059,AREA-06,2025-01,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01060,AREA-06,2025-01,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01061,AREA-07,2025-01,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01062,AREA-08,2025-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01063,AREA-10,2025-01,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01064,AREA-10,2025-01,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01065,AREA-11,2025-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01066,AREA-11,2025-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01067,AREA-11,2025-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01068,AREA-11,2025-01,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01069,AREA-12,2025-01,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01070,AREA-12,2025-01,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01071,AREA-12,2025-01,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01072,AREA-12,2025-01,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01073,AREA-01,2025-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01074,AREA-01,2025-02,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01075,AREA-01,2025-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01076,AREA-01,2025-02,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01077,AREA-01,2025-02,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01078,AREA-02,2025-02,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01079,AREA-03,2025-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01080,AREA-03,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01081,AREA-05,2025-02,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01082,AREA-05,2025-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01083,AREA-05,2025-02,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01084,AREA-05,2025-02,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01085,AREA-06,2025-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01086,AREA-06,2025-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01087,AREA-06,2025-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01088,AREA-06,2025-02,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01089,AREA-06,2025-02,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01090,AREA-06,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01091,AREA-07,2025-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01092,AREA-07,2025-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01093,AREA-07,2025-02,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01094,AREA-07,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01095,AREA-07,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01096,AREA-08,2025-02,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01097,AREA-08,2025-02,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01098,AREA-08,2025-02,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01099,AREA-08,2025-02,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01100,AREA-08,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01101,AREA-09,2025-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01102,AREA-09,2025-02,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01103,AREA-09,2025-02,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01104,AREA-09,2025-02,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01105,AREA-09,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01106,AREA-10,2025-02,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01107,AREA-10,2025-02,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01108,AREA-10,2025-02,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01109,AREA-11,2025-02,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01110,AREA-11,2025-02,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01111,AREA-12,2025-02,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01112,AREA-01,2025-03,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01113,AREA-01,2025-03,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01114,AREA-01,2025-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01115,AREA-02,2025-03,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01116,AREA-02,2025-03,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01117,AREA-03,2025-03,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01118,AREA-03,2025-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01119,AREA-03,2025-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01120,AREA-03,2025-03,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01121,AREA-04,2025-03,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01122,AREA-04,2025-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01123,AREA-05,2025-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01124,AREA-05,2025-03,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01125,AREA-05,2025-03,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01126,AREA-05,2025-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01127,AREA-05,2025-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01128,AREA-07,2025-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01129,AREA-07,2025-03,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01130,AREA-07,2025-03,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01131,AREA-08,2025-03,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01132,AREA-08,2025-03,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01133,AREA-09,2025-03,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01134,AREA-09,2025-03,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01135,AREA-10,2025-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01136,AREA-10,2025-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01137,AREA-10,2025-03,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01138,AREA-10,2025-03,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01139,AREA-11,2025-03,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01140,AREA-11,2025-03,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01141,AREA-12,2025-03,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01142,AREA-12,2025-03,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01143,AREA-01,2025-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01144,AREA-01,2025-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01145,AREA-01,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01146,AREA-01,2025-04,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01147,AREA-01,2025-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01148,AREA-02,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01149,AREA-02,2025-04,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01150,AREA-02,2025-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01151,AREA-02,2025-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01152,AREA-03,2025-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01153,AREA-03,2025-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01154,AREA-03,2025-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01155,AREA-03,2025-04,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01156,AREA-04,2025-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01157,AREA-04,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01158,AREA-04,2025-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01159,AREA-04,2025-04,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01160,AREA-04,2025-04,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01161,AREA-04,2025-04,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01162,AREA-04,2025-04,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01163,AREA-05,2025-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01164,AREA-06,2025-04,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01165,AREA-06,2025-04,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01166,AREA-06,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01167,AREA-06,2025-04,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01168,AREA-06,2025-04,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01169,AREA-08,2025-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01170,AREA-08,2025-04,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-01171,AREA-08,2025-04,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01172,AREA-08,2025-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01173,AREA-09,2025-04,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01174,AREA-09,2025-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01175,AREA-09,2025-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01176,AREA-09,2025-04,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01177,AREA-10,2025-04,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01178,AREA-10,2025-04,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01179,AREA-10,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01180,AREA-11,2025-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01181,AREA-11,2025-04,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01182,AREA-11,2025-04,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01183,AREA-11,2025-04,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01184,AREA-12,2025-04,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01185,AREA-12,2025-04,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01186,AREA-12,2025-04,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01187,AREA-01,2025-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01188,AREA-01,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01189,AREA-02,2025-05,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01190,AREA-02,2025-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01191,AREA-02,2025-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01192,AREA-02,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01193,AREA-02,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01194,AREA-02,2025-05,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01195,AREA-03,2025-05,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01196,AREA-03,2025-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01197,AREA-03,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01198,AREA-04,2025-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01199,AREA-04,2025-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01200,AREA-04,2025-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01201,AREA-04,2025-05,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01202,AREA-04,2025-05,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01203,AREA-04,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01204,AREA-04,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01205,AREA-05,2025-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01206,AREA-05,2025-05,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01207,AREA-05,2025-05,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01208,AREA-06,2025-05,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01209,AREA-07,2025-05,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01210,AREA-07,2025-05,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01211,AREA-07,2025-05,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01212,AREA-07,2025-05,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01213,AREA-07,2025-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01214,AREA-07,2025-05,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01215,AREA-07,2025-05,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01216,AREA-07,2025-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01217,AREA-08,2025-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01218,AREA-08,2025-05,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01219,AREA-08,2025-05,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01220,AREA-10,2025-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01221,AREA-10,2025-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01222,AREA-10,2025-05,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01223,AREA-10,2025-05,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01224,AREA-10,2025-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01225,AREA-11,2025-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01226,AREA-11,2025-05,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01227,AREA-11,2025-05,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01228,AREA-12,2025-05,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01229,AREA-12,2025-05,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01230,AREA-12,2025-05,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01231,AREA-12,2025-05,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01232,AREA-01,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01233,AREA-03,2025-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01234,AREA-03,2025-06,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01235,AREA-03,2025-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01236,AREA-03,2025-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01237,AREA-03,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01238,AREA-03,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01239,AREA-03,2025-06,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01240,AREA-03,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01241,AREA-03,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01242,AREA-04,2025-06,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01243,AREA-04,2025-06,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01244,AREA-04,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01245,AREA-05,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01246,AREA-05,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01247,AREA-05,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01248,AREA-05,2025-06,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01249,AREA-05,2025-06,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01250,AREA-06,2025-06,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01251,AREA-07,2025-06,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01252,AREA-07,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01253,AREA-08,2025-06,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01254,AREA-08,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01255,AREA-09,2025-06,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01256,AREA-09,2025-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01257,AREA-09,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01258,AREA-10,2025-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01259,AREA-10,2025-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01260,AREA-10,2025-06,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-01261,AREA-10,2025-06,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01262,AREA-10,2025-06,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01263,AREA-10,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01264,AREA-11,2025-06,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01265,AREA-11,2025-06,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01266,AREA-11,2025-06,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01267,AREA-11,2025-06,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01268,AREA-12,2025-06,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01269,AREA-12,2025-06,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01270,AREA-12,2025-06,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01271,AREA-01,2025-07,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01272,AREA-01,2025-07,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01273,AREA-01,2025-07,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01274,AREA-01,2025-07,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01275,AREA-01,2025-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01276,AREA-01,2025-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01277,AREA-02,2025-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01278,AREA-02,2025-07,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01279,AREA-02,2025-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01280,AREA-03,2025-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01281,AREA-03,2025-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01282,AREA-04,2025-07,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01283,AREA-04,2025-07,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01284,AREA-04,2025-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01285,AREA-04,2025-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01286,AREA-04,2025-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01287,AREA-04,2025-07,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01288,AREA-05,2025-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01289,AREA-05,2025-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01290,AREA-06,2025-07,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01291,AREA-06,2025-07,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01292,AREA-07,2025-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01293,AREA-07,2025-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01294,AREA-07,2025-07,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-01295,AREA-07,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01296,AREA-07,2025-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01297,AREA-07,2025-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01298,AREA-08,2025-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01299,AREA-08,2025-07,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01300,AREA-08,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01301,AREA-08,2025-07,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01302,AREA-08,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01303,AREA-08,2025-07,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01304,AREA-08,2025-07,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01305,AREA-08,2025-07,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01306,AREA-08,2025-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01307,AREA-09,2025-07,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01308,AREA-11,2025-07,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01309,AREA-11,2025-07,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01310,AREA-11,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01311,AREA-11,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01312,AREA-11,2025-07,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01313,AREA-11,2025-07,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01314,AREA-12,2025-07,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01315,AREA-02,2025-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01316,AREA-02,2025-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01317,AREA-02,2025-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01318,AREA-02,2025-08,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01319,AREA-02,2025-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01320,AREA-02,2025-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01321,AREA-02,2025-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01322,AREA-02,2025-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01323,AREA-03,2025-08,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01324,AREA-03,2025-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01325,AREA-04,2025-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01326,AREA-04,2025-08,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01327,AREA-05,2025-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01328,AREA-05,2025-08,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01329,AREA-05,2025-08,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01330,AREA-05,2025-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01331,AREA-06,2025-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01332,AREA-06,2025-08,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01333,AREA-06,2025-08,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01334,AREA-07,2025-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01335,AREA-07,2025-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01336,AREA-07,2025-08,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01337,AREA-07,2025-08,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01338,AREA-07,2025-08,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01339,AREA-08,2025-08,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01340,AREA-08,2025-08,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01341,AREA-08,2025-08,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01342,AREA-09,2025-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01343,AREA-09,2025-08,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01344,AREA-10,2025-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01345,AREA-10,2025-08,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01346,AREA-10,2025-08,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01347,AREA-11,2025-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01348,AREA-11,2025-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01349,AREA-11,2025-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01350,AREA-11,2025-08,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01351,AREA-11,2025-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01352,AREA-11,2025-08,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01353,AREA-11,2025-08,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01354,AREA-12,2025-08,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01355,AREA-01,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01356,AREA-01,2025-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01357,AREA-01,2025-09,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01358,AREA-01,2025-09,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01359,AREA-01,2025-09,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01360,AREA-01,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01361,AREA-02,2025-09,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01362,AREA-02,2025-09,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01363,AREA-03,2025-09,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01364,AREA-03,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01365,AREA-04,2025-09,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01366,AREA-05,2025-09,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01367,AREA-05,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01368,AREA-05,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01369,AREA-06,2025-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01370,AREA-06,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01371,AREA-06,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01372,AREA-07,2025-09,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01373,AREA-07,2025-09,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01374,AREA-07,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01375,AREA-07,2025-09,Robbery,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01376,AREA-07,2025-09,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01377,AREA-08,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01378,AREA-08,2025-09,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01379,AREA-09,2025-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01380,AREA-09,2025-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01381,AREA-09,2025-09,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01382,AREA-09,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01383,AREA-10,2025-09,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01384,AREA-10,2025-09,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-01385,AREA-10,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01386,AREA-10,2025-09,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01387,AREA-11,2025-09,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01388,AREA-11,2025-09,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01389,AREA-12,2025-09,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01390,AREA-12,2025-09,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01391,AREA-12,2025-09,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01392,AREA-12,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01393,AREA-12,2025-09,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01394,AREA-12,2025-09,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01395,AREA-01,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01396,AREA-01,2025-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01397,AREA-01,2025-10,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01398,AREA-01,2025-10,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01399,AREA-01,2025-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01400,AREA-01,2025-10,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01401,AREA-01,2025-10,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01402,AREA-02,2025-10,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01403,AREA-02,2025-10,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01404,AREA-02,2025-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01405,AREA-02,2025-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01406,AREA-03,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01407,AREA-03,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01408,AREA-03,2025-10,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01409,AREA-03,2025-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01410,AREA-03,2025-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01411,AREA-03,2025-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01412,AREA-04,2025-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01413,AREA-04,2025-10,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01414,AREA-04,2025-10,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01415,AREA-05,2025-10,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01416,AREA-05,2025-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01417,AREA-05,2025-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01418,AREA-06,2025-10,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01419,AREA-06,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01420,AREA-06,2025-10,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01421,AREA-07,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01422,AREA-07,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01423,AREA-07,2025-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01424,AREA-08,2025-10,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01425,AREA-08,2025-10,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01426,AREA-08,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01427,AREA-08,2025-10,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01428,AREA-09,2025-10,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01429,AREA-09,2025-10,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01430,AREA-10,2025-10,Fraud,Fraud-related,Referred,Simulated record,SYNTHETIC
+SC-01431,AREA-10,2025-10,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01432,AREA-10,2025-10,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01433,AREA-10,2025-10,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01434,AREA-01,2025-11,Other offenses,Other,Not specified,Simulated record,SYNTHETIC
+SC-01435,AREA-01,2025-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01436,AREA-01,2025-11,Property damage,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01437,AREA-01,2025-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01438,AREA-01,2025-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01439,AREA-02,2025-11,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01440,AREA-02,2025-11,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01441,AREA-02,2025-11,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01442,AREA-03,2025-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01443,AREA-03,2025-11,Robbery,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01444,AREA-03,2025-11,Robbery,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01445,AREA-03,2025-11,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01446,AREA-03,2025-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01447,AREA-03,2025-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01448,AREA-03,2025-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01449,AREA-04,2025-11,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01450,AREA-04,2025-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01451,AREA-05,2025-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01452,AREA-06,2025-11,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01453,AREA-06,2025-11,Physical injuries,Person-related,Closed,Simulated record,SYNTHETIC
+SC-01454,AREA-07,2025-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01455,AREA-07,2025-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01456,AREA-08,2025-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01457,AREA-09,2025-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01458,AREA-10,2025-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01459,AREA-10,2025-11,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01460,AREA-11,2025-11,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01461,AREA-11,2025-11,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01462,AREA-11,2025-11,Other offenses,Other,Under review,Simulated record,SYNTHETIC
+SC-01463,AREA-11,2025-11,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01464,AREA-11,2025-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01465,AREA-11,2025-11,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01466,AREA-11,2025-11,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01467,AREA-12,2025-11,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01468,AREA-12,2025-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01469,AREA-12,2025-11,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01470,AREA-01,2025-12,Fraud,Fraud-related,Not specified,Simulated record,SYNTHETIC
+SC-01471,AREA-01,2025-12,Property damage,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01472,AREA-01,2025-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01473,AREA-01,2025-12,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01474,AREA-01,2025-12,Theft,Property-related,Not specified,Simulated record,SYNTHETIC
+SC-01475,AREA-01,2025-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01476,AREA-02,2025-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01477,AREA-02,2025-12,Robbery,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01478,AREA-03,2025-12,Physical injuries,Person-related,Not specified,Simulated record,SYNTHETIC
+SC-01479,AREA-03,2025-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01480,AREA-03,2025-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01481,AREA-03,2025-12,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01482,AREA-03,2025-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01483,AREA-04,2025-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01484,AREA-04,2025-12,Theft,Property-related,Referred,Simulated record,SYNTHETIC
+SC-01485,AREA-05,2025-12,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01486,AREA-05,2025-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01487,AREA-06,2025-12,Other offenses,Other,Closed,Simulated record,SYNTHETIC
+SC-01488,AREA-06,2025-12,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01489,AREA-06,2025-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01490,AREA-07,2025-12,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01491,AREA-07,2025-12,Physical injuries,Person-related,Referred,Simulated record,SYNTHETIC
+SC-01492,AREA-09,2025-12,Theft,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01493,AREA-10,2025-12,Fraud,Fraud-related,Under review,Simulated record,SYNTHETIC
+SC-01494,AREA-10,2025-12,Physical injuries,Person-related,Under review,Simulated record,SYNTHETIC
+SC-01495,AREA-11,2025-12,Fraud,Fraud-related,Closed,Simulated record,SYNTHETIC
+SC-01496,AREA-11,2025-12,Theft,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01497,AREA-12,2025-12,Other offenses,Other,Referred,Simulated record,SYNTHETIC
+SC-01498,AREA-12,2025-12,Property damage,Property-related,Closed,Simulated record,SYNTHETIC
+SC-01499,AREA-12,2025-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
+SC-01500,AREA-12,2025-12,Property damage,Property-related,Under review,Simulated record,SYNTHETIC
